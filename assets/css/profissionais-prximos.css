@@ -1,0 +1,118 @@
+﻿.navigation-wrapper {
+  display: contents;
+}
+ 
+.navigation-container1 {
+  display: contents;
+}
+ 
+.navigation-container2 {
+  display: none;
+}
+ 
+.navigation-container3 {
+  display: contents;
+}
+
+.footer-wrapper {
+  display: contents;
+}
+ 
+.footer-container1 {
+  display: contents;
+}
+ 
+.footer-container2 {
+  display: none;
+}
+ 
+.footer-container3 {
+  display: contents;
+}
+
+.profissionais-prximos-container10 {
+  width: 100%;
+  display: block;
+  min-height: 100vh;
+}
+
+section {
+  position: relative;
+  overflow: hidden;
+  padding: var(--spacing-4xl) 0;
+}
+ 
+.profissionais-prximos-thq-mapa-interativomain-elm {
+  width: 694px;
+  height: 828px;
+}
+ 
+.profissionais-prximos-thq-mapa-interativomock-elm {
+  width: 100%;
+  height: 100%;
+}
+ 
+.profissionais-prximos-thq-mapa-interativobg-elm {
+  width: 100%;
+  height: 820px;
+}
+ 
+.profissionais-prximos-thq-mapa-interativosidebar-elm {
+  width: 520px;
+  padding: var(--spacing-2xl);
+  max-width: 442px;
+  min-height: auto;
+  padding-top: spacing-2xl;
+  padding-left: spacing-2xl;
+  padding-bottom: spacing-2xl;
+}
+ 
+.profissionais-prximos-container17 {
+  display: none;
+}
+ 
+.profissionais-prximos-container18 {
+  display: contents;
+}
+ 
+.profissionais-prximos-container19 {
+  display: none;
+}
+ 
+.profissionais-prximos-container20 {
+  display: contents;
+}
+ 
+.profissionais-prximos-container21 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.profissionais-prximos-icon39 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.profissionais-prximos-text53 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+
